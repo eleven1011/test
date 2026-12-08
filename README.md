@@ -2,6 +2,11 @@
 
 A Hono REST API that runs on Cloudflare Workers and uses PostgreSQL through Drizzle ORM.
 
+```bash
+git clone https://github.com/eleven1011/test.git
+cd test
+```
+
 ## Features
 
 - Hono application built for Cloudflare Workers
